@@ -1,0 +1,6 @@
+## Установлены следующие зависимости:
+- selenium,
+- requests,
+- pytest,
+- allure
+- datetime
